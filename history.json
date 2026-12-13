@@ -10,5 +10,53 @@
         "prediction": "Versicolor",
         "processing_time": 0.001,
         "created_at": "30/09/2026 01:49:50"
+    },
+    {
+        "prediction_id": 2,
+        "user_id": 2,
+        "sepal_length": 2.0,
+        "sepal_width": 3.0,
+        "petal_length": 6.0,
+        "petal_width": 4.0,
+        "model_name": "SVM",
+        "prediction": "Virginica",
+        "processing_time": 0.0284,
+        "created_at": "30/09/2026 02:14:24"
+    },
+    {
+        "prediction_id": 3,
+        "user_id": 3,
+        "sepal_length": 3.0,
+        "sepal_width": 3.0,
+        "petal_length": 2.0,
+        "petal_width": 4.0,
+        "model_name": "SVM",
+        "prediction": "Virginica",
+        "processing_time": 0.0272,
+        "created_at": "30/09/2026 02:36:51"
+    },
+    {
+        "prediction_id": 4,
+        "user_id": 3,
+        "sepal_length": 4.0,
+        "sepal_width": 4.0,
+        "petal_length": 3.0,
+        "petal_width": 5.0,
+        "model_name": "SVM",
+        "prediction": "Virginica",
+        "processing_time": 0.0253,
+        "created_at": "30/09/2026 02:47:34"
+    },
+    {
+        "prediction_id": 5,
+        "user_id": 1,
+        "sepal_length": 3.0,
+        "sepal_width": 5.0,
+        "petal_length": 2.0,
+        "petal_width": 5.0,
+        "model_name": "SVM",
+        "prediction": "Virginica",
+        "processing_time": 0.0254,
+        "created_at": "30/09/2026 03:28:03"
     }
 ]

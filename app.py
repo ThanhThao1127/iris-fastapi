@@ -15,7 +15,9 @@ from psycopg2.extras import RealDictCursor
 # ĐƯỜNG DẪN FILE
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+from dotenv import load_dotenv
 
+load_dotenv()
 # DATABASE
 DATABASE_URL = os.getenv("DATABASE_URL")
 
